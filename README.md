@@ -26,6 +26,6 @@ python3 src/metricas.py
 python3 -m unittest discover -s tests -v
 ```
 
-## Usuario
+## Nombre de usuario
 
 Gonzalo Fernández Suárez
