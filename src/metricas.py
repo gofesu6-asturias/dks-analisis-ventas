@@ -19,4 +19,4 @@ if __name__ == "__main__":
     datos = cargar_ventas(str(ruta_csv))
     print(f"Registros válidos: {len(datos)}")
     print(f"Facturación total (bruta):  {ingresos_totales(datos):.2f} EUR")
-    print(f"Ticket medio:      {ticket_medio(datos):.2f} EUR")
+    print(f"Importe medio por compra:      {ticket_medio(datos):.2f} EUR")

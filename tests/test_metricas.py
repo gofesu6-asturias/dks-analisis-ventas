@@ -28,6 +28,10 @@ class TestMetricas(unittest.TestCase):
     def test_ticket_medio_lista_vacia(self):
         self.assertEqual(ticket_medio([]), 0.0)
 
+    def test_ticket_medio_un_pedido(self):
+        ventas = [{"categoria": "Libros", "unidades": 3, "precio_unitario": 50.0}]
+        self.assertAlmostEqual(ticket_medio(ventas), 150.0)
+
 
 if __name__ == "__main__":
     unittest.main()
